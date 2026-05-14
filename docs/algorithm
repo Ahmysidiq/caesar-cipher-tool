@@ -1,0 +1,33 @@
+TASK TO DO
+
+Understand Caesar Cypher
+
+::It was named afterJulio Caesar for protecting military communications, it is a Substitution Cypher
+
+HOW IT WORKS
+
+:::
+	It replaces the letters in a plain text by shifting it through a set of fixed characters a number of time known as the key 
+	In a set of alphabets and a key of 3
+	A becomes D
+	B becomes E
+	C becomes F 
+:::
+
+	Mathematical Representation is: 
+	
+	E_n(x) = (x + n) mod 26
+	
+	26 because that is the total number of alphabets in the English Language
+	
+Vulnerability
+
+Brute Force
+-- There are only 26 letters which makes it 25 possibilitites excluding the initial shift to get back to the initial string which new computers can achieve in seconds...
+Frequency Analysis
+--Since some letters appearr more frequently than others in a sentence such as 'e', even if the shift is unknown whether to the left or to the rigt, A cryptanalyst can look at which letter appear frequently and guess the shift especially with reccuring vowel letters, 'a,e,i,o,u' 
+
+~~TASK ~~
+Implement a Caesar Cipher program that allows users to encrypt and decrypt secret messages using a sepcific shift value.
+
+
